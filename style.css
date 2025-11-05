@@ -1,6 +1,6 @@
-@import url('https://fonts.googleapis.com/css2?family=Jim+Nightshade&display=swap');
+  @import url('https://fonts.googleapis.com/css2?family=Jim+Nightshade&display=swap');
 body{
-    background-color: rgb(63, 61, 61);
+    background-color: black;
 }
 .Ninja{
     width: 1366px;
@@ -40,7 +40,8 @@ body{
 .orta {
     display: flex;
     align-items: center; 
-    gap: 10px; 
+    gap: 10px;
+    
 }
 .menyu{
     display: flex;
@@ -70,10 +71,11 @@ body{
 }
 .G12{
     margin-left: 850px;
-    margin-top: -900px;
+    margin-top: -100px;
     width: 300px;
     height: 40px;
 }
+
 .menyu2{
       display: flex;
     flex-direction: column;
@@ -103,7 +105,7 @@ body{
     width: 125px;
     height: 35px;
     margin-left: 800px;
-    margin-top: -70px; 
+    margin-top: -78px; 
 }
 .rasm2{
     width: 38px;
@@ -142,3 +144,23 @@ body{
     margin-left: 1050px;
     margin-top: -20px;
 }
+.More{
+    color: white;
+    font-size: 15px;
+    margin-left: 833px;
+    margin-top: 20px;
+}
+.Get{
+    margin-left:930px ;
+    color: white;
+    
+    margin-top: -35px;
+}
+.boa{
+    
+    margin-left: 870px;
+     margin-top: -40px ;
+}
+
+
+
