@@ -45,7 +45,7 @@ body{
 .menyu{
     display: flex;
     flex-direction: column;
-    margin-top: 115px;
+    margin-top: 110px;
     
 }
 .menyu a{
@@ -69,8 +69,8 @@ body{
     color: #FFFFFF;
 }
 .G12{
-    margin-left: 950px;
-    margin-top: -600px;
+    margin-left: 850px;
+    margin-top: -900px;
     width: 300px;
     height: 40px;
 }
@@ -87,12 +87,12 @@ body{
 
 }
 .ongt{
-    margin-left: 900px;
+    margin-left: 800px;
     color: #FFFFFF75;
     margin-top: 20px;
 }
 .ongt1{
-    margin-left: 900px;
+    margin-left: 800px;
     color: #FFFFFF75;
     margin-top: -125px;
 }
@@ -102,13 +102,13 @@ body{
 .rasm1{
     width: 125px;
     height: 35px;
-    margin-left: 905px;
+    margin-left: 800px;
     margin-top: -70px; 
 }
 .rasm2{
     width: 38px;
     height: 38px;
-    margin-left: 1060px;
+    margin-left: 950px;
     margin-top: -38px;
 }
 .gap1{
@@ -116,13 +116,13 @@ body{
    font-family:Arial, sans-serif;
     color: white;  
     text-decoration:none;
-    margin-left: 1115px;
+    margin-left: 1000px;
     margin-top: -29px;
 }
 .blur{
     width: 180px;
     height: 70px;
-    margin-left: 905px;
+    margin-left: 800px;
     margin-top: 22px;
 }
 .rasm3{
